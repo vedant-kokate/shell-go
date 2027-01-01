@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/shell/5aae68bc-c418-435a-992f-cb52cf1a03e1)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # Shell in Go
 
 A small POSIX-style shell written from scratch in Go, in about 1,150 lines, using only the standard library. It runs programs from `PATH`, and it has bash-style quoting, variables, redirection, pipelines and background jobs. It also has a line editor of its own, with tab completion and history.
@@ -95,3 +93,5 @@ HISTFILE=~/.myshell_history ./your_program.sh   # keep history between runs
 ```
 
 There's no local test suite. The shell was tested against CodeCrafters' tester with `codecrafters submit`.
+
+[![progress-banner](https://backend.codecrafters.io/progress/shell/5aae68bc-c418-435a-992f-cb52cf1a03e1)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
